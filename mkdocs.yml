@@ -1,0 +1,17 @@
+site_name: Moje projekty
+site_author: Marcin
+site_description: >-
+  Portfolio moich wspaniałych projektów z Data Science i AI!
+theme:
+  name: material
+  language: pl
+  features:
+    - navigation.sections
+nav:
+  - Strona Domowa: index.md
+  - Obecny projekt:
+      - "Titanic": titanic/index.md
+  - Poprzednie projekty:
+      - "Iris": iris/index.md
+markdown_extensions:
+  - attr_list
