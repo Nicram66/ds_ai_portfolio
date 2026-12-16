@@ -8,6 +8,18 @@ Aplikacja w Streamlit, która z jednego pomysłu tworzy kompletne, ilustrowane o
 
 ![Krok 1: wpisanie tematu opowiadania](img/krok1-temat.png)
 
+## Przykładowe opowiadanie
+
+Opowiadanie „Zosia i Macko: Przyjaciele z Bagna” zostało w całości wygenerowane przez aplikację, razem z tekstem, podziałem na sceny i ilustracjami.
+
+<div class="pdf-preview">
+  <a href="przyklad/zosia-i-macko.pdf"><img src="przyklad/strona-1.jpg" alt="Strona 1 opowiadania" loading="lazy"></a>
+  <a href="przyklad/zosia-i-macko.pdf"><img src="przyklad/strona-2.jpg" alt="Strona 2 opowiadania" loading="lazy"></a>
+  <a href="przyklad/zosia-i-macko.pdf"><img src="przyklad/strona-3.jpg" alt="Strona 3 opowiadania" loading="lazy"></a>
+</div>
+
+[Otwórz cały PDF (6 stron, 16 MB)](przyklad/zosia-i-macko.pdf){ .md-button .md-button--primary }
+
 ## Jak działa
 
 1. Na podstawie podanego tematu generuje tytuł i zarys fabuły, które można edytować.

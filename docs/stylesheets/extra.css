@@ -42,7 +42,7 @@ body {
 
 /* Ukryj spis treści po prawej stronie */
 .md-sidebar--secondary {
-  display: none;
+  display: none !important;
 }
 
 /* ---------- Sekcja powitalna ---------- */
@@ -218,4 +218,25 @@ body {
   .md-typeset .hero h1 {
     font-size: 1.8rem;
   }
+}
+
+/* ---------- Podgląd PDF ---------- */
+.pdf-preview {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0;
+}
+
+.pdf-preview img {
+  display: block;
+  width: 100%;
+  border: 1px solid #dcebe1;
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 18px -10px #2f6b4659;
+  transition: transform 0.2s ease;
+}
+
+.pdf-preview a:hover img {
+  transform: translateY(-3px);
 }
