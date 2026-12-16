@@ -8505,7 +8505,7 @@ memory usage: 6.0+ KB
 
 <span class="c1"># Formatowanie wyników tak, aby wszystkie dane znalazły się w jednym rzędzie</span>
 
-<span class="n">formatted_stats</span> <span class="o">=</span> <span class="n">grouped_stats</span><span class="o">.</span><span class="n">stack</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+<span class="n">formatted_stats</span> <span class="o">=</span> <span class="n">grouped_stats</span><span class="o">.</span><span class="n">stack</span><span class="p">(</span><span class="n">future_stack</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
 
 <span class="c1"># Wyświetlanie wyników w równych odstępach</span>
 
@@ -8547,14 +8547,6 @@ Iris-versicolor     max                         7.000000                        
  Iris-virginica     50%                         6.500000                          3.000000                       5.550000                        2.000000
  Iris-virginica     75%                         6.900000                          3.175000                       5.875000                        2.300000
  Iris-virginica     max                         7.900000                          3.800000                       6.900000                        2.500000
-</pre>
-</div>
-</div>
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre>/var/folders/sw/l0x_g0tj7mx9bqr80_9zwj880000gn/T/ipykernel_97655/1548121758.py:7: FutureWarning: The previous implementation of stack is deprecated and will be removed in a future version of pandas. See the What's New notes for pandas 2.1.0 for details. Specify future_stack=True to adopt the new implementation and silence this warning.
-  formatted_stats = grouped_stats.stack().reset_index()
 </pre>
 </div>
 </div>

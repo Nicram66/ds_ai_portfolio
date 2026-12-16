@@ -1,7 +1,7 @@
 # Iris
 
-Eksploracyjna analiza zbioru danych Iris, zawierającego pomiary kielicha i płatków trzech gatunków irysów: Iris setosa, Iris versicolor i Iris virginica.
+Analiza pomiarów kielicha i płatka 150 kwiatów pokazuje, że wymiary te pozwalają rozróżnić trzy gatunki irysów, z których Iris setosa wyróżnia się najwyraźniej.
 
-[Otwórz notatnik w pełnym oknie](iris.html){ .md-button .md-button--primary } [Pobierz plik .ipynb](iris.ipynb){ .md-button }
+[Otwórz notatnik w pełnym oknie](iris.html){ .md-button .md-button--primary }
 
-<iframe src="iris.html" title="Notatnik Iris" style="width: 100%; height: 80vh; border: 1px solid #ddd;"></iframe>
+<iframe class="notebook-frame" src="iris.html" title="Notatnik Iris"></iframe>

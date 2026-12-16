@@ -1,0 +1,26 @@
+:root {
+  --md-primary-fg-color: #b5dfc0;
+  --md-primary-fg-color--light: #cdebd5;
+  --md-primary-fg-color--dark: #8cc79c;
+  --md-primary-bg-color: #1f3d2b;
+  --md-primary-bg-color--light: #1f3d2bb3;
+  --md-accent-fg-color: #4f9a68;
+  --md-typeset-a-color: #3c8055;
+}
+
+.md-header .md-search__input {
+  background-color: #ffffff66;
+  color: #1f3d2b;
+}
+
+.md-header .md-search__input::placeholder,
+.md-header .md-search__icon {
+  color: #1f3d2bb3;
+}
+
+.notebook-frame {
+  width: 100%;
+  height: 80vh;
+  border: 1px solid #dde9e0;
+  border-radius: 4px;
+}

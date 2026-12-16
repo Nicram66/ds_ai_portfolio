@@ -7,6 +7,8 @@ theme:
   language: pl
   features:
     - navigation.sections
+extra_css:
+  - stylesheets/extra.css
 nav:
   - Strona Domowa: index.md
   - Obecny projekt:
