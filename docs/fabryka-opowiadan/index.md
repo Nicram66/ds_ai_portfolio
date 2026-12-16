@@ -4,6 +4,10 @@ Aplikacja w Streamlit, która z jednego pomysłu tworzy kompletne, ilustrowane o
 
 [Kod na GitHubie](https://github.com/Nicram66/fabryka_opowiadan_AI){ .md-button .md-button--primary }
 
+## Zrzuty ekranu
+
+![Krok 1: wpisanie tematu opowiadania](img/krok1-temat.png)
+
 ## Jak działa
 
 1. Na podstawie podanego tematu generuje tytuł i zarys fabuły, które można edytować.
