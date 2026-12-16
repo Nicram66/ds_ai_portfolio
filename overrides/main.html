@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if not page.is_homepage %}
+    <a class="back-home" href="{{ base_url }}/">← Strona główna</a>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

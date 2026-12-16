@@ -25,14 +25,11 @@
   border-radius: 4px;
 }
 
-/* ---------- Tło całej strony ---------- */
+/* ---------- Tło całej strony: góry i las ---------- */
 body {
   background:
-    radial-gradient(60rem 40rem at 110% -10%, #d9f2e1 0%, transparent 60%),
-    radial-gradient(50rem 35rem at -10% 20%, #e6f4ee 0%, transparent 55%),
-    radial-gradient(45rem 30rem at 60% 110%, #f3efe2 0%, transparent 60%),
-    #fbfdfb;
-  background-attachment: fixed;
+    url("../assets/tlo-gory-las.svg") center bottom / 100% auto no-repeat fixed,
+    linear-gradient(180deg, #f4faf6 0%, #eef7f1 55%, #e6f2ea 100%) fixed;
 }
 
 .md-main,
@@ -208,7 +205,7 @@ body {
 
 @media screen and (max-width: 44.9375em) {
   body {
-    background-attachment: scroll;
+    background-size: 220% auto, auto;
   }
 
   .hero {
@@ -256,4 +253,42 @@ body {
 .md-typeset .screens img {
   border-radius: 0.6rem;
   box-shadow: 0 6px 18px -10px #2f6b4659;
+}
+
+/* ---------- Bez panelu nawigacji po lewej ---------- */
+.md-sidebar--primary,
+.md-header__button[for="__drawer"] {
+  display: none !important;
+}
+
+.md-main__inner {
+  max-width: 54rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.md-content {
+  margin: 1rem 0 3rem;
+  padding: 0.6rem 0.4rem;
+  border-radius: 1.25rem;
+  background: #ffffffc4;
+  backdrop-filter: blur(3px);
+  box-shadow: 0 10px 30px -18px #2f6b4640;
+}
+
+/* ---------- Przycisk powrotu ---------- */
+.back-home {
+  display: inline-block;
+  margin: 1.2rem 0 0.4rem 0;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: #1f3d2b;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #ffffff !important;
+  transition: background 0.2s ease;
+}
+
+.back-home:hover {
+  background: #3c8055;
 }
