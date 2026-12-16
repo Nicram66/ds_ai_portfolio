@@ -28,6 +28,14 @@ hide:
   <span class="card__tags"><span>Streamlit</span><span>OpenAI</span><span>PDF</span></span>
 </a>
 
+<a class="card" href="polmaraton/">
+  <span class="card__badge">Uczenie maszynowe</span>
+  <span class="card__icon">🏃</span>
+  <span class="card__title">Estymator czasu półmaratonu</span>
+  <span class="card__text">Aplikacja, która z opisu napisanego własnymi słowami odczytuje płeć, wiek i czas na 5 km, a model ML szacuje na tej podstawie czas półmaratonu ze średnim błędem około 5 minut.</span>
+  <span class="card__tags"><span>scikit-learn</span><span>OpenAI</span><span>Langfuse</span></span>
+</a>
+
 <a class="card" href="titanic/">
   <span class="card__badge">Analiza danych</span>
   <span class="card__icon">🚢</span>

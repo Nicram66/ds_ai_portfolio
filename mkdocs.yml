@@ -14,8 +14,11 @@ nav:
   - Obecny projekt:
       - "Fabryka opowiadań AI": fabryka-opowiadan/index.md
   - Poprzednie projekty:
+      - "Estymator czasu półmaratonu": polmaraton/index.md
       - "Titanic": titanic/index.md
       - "Iris": iris/index.md
 markdown_extensions:
   - attr_list
   - md_in_html
+  - admonition
+  - tables

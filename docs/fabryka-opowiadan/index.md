@@ -6,7 +6,19 @@ Aplikacja w Streamlit, która z jednego pomysłu tworzy kompletne, ilustrowane o
 
 ## Zrzuty ekranu
 
-![Krok 1: wpisanie tematu opowiadania](img/krok1-temat.png)
+<div class="screens" markdown>
+
+<figure markdown>
+![Krok 1: temat, wygenerowany tytuł i opis](img/krok1-tytul-i-opis.jpg)
+<figcaption>Krok 1: z podanego tematu AI tworzy tytuł i opis historii.</figcaption>
+</figure>
+
+<figure markdown>
+![Krok 2: podział historii na sceny](img/krok2-sceny.jpg)
+<figcaption>Krok 2: AI dzieli historię na 6 scen.</figcaption>
+</figure>
+
+</div>
 
 ## Przykładowe opowiadanie
 

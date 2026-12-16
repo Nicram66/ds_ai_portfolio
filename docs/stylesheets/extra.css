@@ -240,3 +240,20 @@ body {
 .pdf-preview a:hover img {
   transform: translateY(-3px);
 }
+
+/* ---------- Zrzuty ekranu ---------- */
+.screens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.2rem;
+  align-items: start;
+}
+
+.md-typeset .screens figure {
+  margin: 0;
+}
+
+.md-typeset .screens img {
+  border-radius: 0.6rem;
+  box-shadow: 0 6px 18px -10px #2f6b4659;
+}
